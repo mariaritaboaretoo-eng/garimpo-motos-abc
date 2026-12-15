@@ -1,5 +1,5 @@
 {
-  "atualizado": "15/12/2026 as 06:10",
+  "atualizado": "15/12/2026 as 08:57",
   "achados": [
     {
       "titulo": "Honda CG 160 FAN Flex 2023",
@@ -75,6 +75,25 @@
       "modelo_fipe": "XRE 300/ 300 ABS/ FLEX",
       "desconto_pct": 16.3,
       "economia": 4862,
+      "confianca_fipe": 1.6
+    },
+    {
+      "titulo": "Yamaha XTZ 150 Crosser S Flex 2026",
+      "modelo_olx": "XTZ 150 Crosser S Flex",
+      "marca_olx": "Yamaha",
+      "preco": 18000,
+      "ano": 2026,
+      "km": 3000,
+      "municipio": "Santo André",
+      "uf": "SP",
+      "particular": true,
+      "url": "https://sp.olx.com.br/sao-paulo-e-regiao/autos-e-pecas/motos/yamaha-xtz-150-crosser-s-flex-2026-1561112230",
+      "texto": "Yamaha XTZ 150 Crosser S Flex 2026",
+      "modelo_monitorado": "Yamaha Crosser 150",
+      "fipe": 20811.0,
+      "modelo_fipe": "XTZ 150 CROSSER S FLEX",
+      "desconto_pct": 13.5,
+      "economia": 2811,
       "confianca_fipe": 1.6
     },
     {
