@@ -1,5 +1,5 @@
 {
-  "atualizado": "16/12/2026 as 17:36",
+  "atualizado": "16/12/2026 as 19:34",
   "achados": [
     {
       "titulo": "Yamaha Factor 150 2023",
@@ -189,25 +189,6 @@
       "modelo_fipe": "XRE 300/ 300 ABS/ FLEX",
       "desconto_pct": 7.1,
       "economia": 2112,
-      "confianca_fipe": 1.6
-    },
-    {
-      "titulo": "Honda PCX DLX ABS 160CC 2024",
-      "modelo_olx": "PCX 160 DLX",
-      "marca_olx": "Honda",
-      "preco": 17900,
-      "ano": 2024,
-      "km": 14500,
-      "municipio": "Santo André",
-      "uf": "SP",
-      "particular": true,
-      "url": "https://sp.olx.com.br/sao-paulo-e-regiao/autos-e-pecas/motos/honda-pcx-dlx-abs-160cc-2024-1561057822",
-      "texto": "Honda PCX DLX ABS 160CC 2024",
-      "modelo_monitorado": "Honda PCX",
-      "fipe": 18935.0,
-      "modelo_fipe": "PCX 160 ",
-      "desconto_pct": 5.5,
-      "economia": 1035,
       "confianca_fipe": 1.6
     }
   ]
