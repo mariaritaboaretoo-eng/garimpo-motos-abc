@@ -1,6 +1,25 @@
 {
-  "atualizado": "16/12/2026 as 19:34",
+  "atualizado": "17/12/2026 as 14:28",
   "achados": [
+    {
+      "titulo": "HONDA PCX 2024 - IMPECÁVEL ",
+      "modelo_olx": "PCX 160 DLX",
+      "marca_olx": "Honda",
+      "preco": 14900,
+      "ano": 2024,
+      "km": 18500,
+      "municipio": "Diadema",
+      "uf": "SP",
+      "particular": true,
+      "url": "https://sp.olx.com.br/sao-paulo-e-regiao/autos-e-pecas/motos/honda-pcx-2024-impecavel-1554206852",
+      "texto": "HONDA PCX 2024 - IMPECÁVEL ",
+      "modelo_monitorado": "Honda PCX",
+      "fipe": 18935.0,
+      "modelo_fipe": "PCX 160 ",
+      "desconto_pct": 21.3,
+      "economia": 4035,
+      "confianca_fipe": 1.6
+    },
     {
       "titulo": "Yamaha Factor 150 2023",
       "modelo_olx": "Factor DX",
@@ -37,25 +56,6 @@
       "modelo_fipe": "XRE 300/ 300 ABS/ FLEX",
       "desconto_pct": 16.3,
       "economia": 4862,
-      "confianca_fipe": 1.6
-    },
-    {
-      "titulo": "PCX 160 ",
-      "modelo_olx": "PCX 160",
-      "marca_olx": "Honda",
-      "preco": 15800,
-      "ano": 2023,
-      "km": 25000,
-      "municipio": "São Bernardo do Campo",
-      "uf": "SP",
-      "particular": true,
-      "url": "https://sp.olx.com.br/sao-paulo-e-regiao/autos-e-pecas/motos/pcx-160-1543372807",
-      "texto": "PCX 160 ",
-      "modelo_monitorado": "Honda PCX",
-      "fipe": 18224.0,
-      "modelo_fipe": "PCX 160 ",
-      "desconto_pct": 13.3,
-      "economia": 2424,
       "confianca_fipe": 1.6
     },
     {
