@@ -1,5 +1,5 @@
 {
-  "atualizado": "17/12/2026 as 16:39",
+  "atualizado": "18/12/2026 as 14:07",
   "achados": [
     {
       "titulo": "HONDA PCX 2024 - IMPECÁVEL ",
@@ -40,22 +40,22 @@
       "confianca_fipe": 0.4
     },
     {
-      "titulo": "Honda XRE 300/ 300 Abs/ Flex 2023",
-      "modelo_olx": "XRE 300/ 300 Abs/ Flex",
+      "titulo": "Honda Biz 2009",
+      "modelo_olx": "Biz 125 KS/ KS F.inj./ks MIX F.injection",
       "marca_olx": "Honda",
-      "preco": 24900,
-      "ano": 2023,
-      "km": 2690,
-      "municipio": "São Caetano do Sul",
+      "preco": 7200,
+      "ano": 2009,
+      "km": 28000,
+      "municipio": "Diadema",
       "uf": "SP",
       "particular": true,
-      "url": "https://sp.olx.com.br/sao-paulo-e-regiao/autos-e-pecas/motos/honda-xre-300-300-abs-flex-2023-1559407853",
-      "texto": "Honda XRE 300/ 300 Abs/ Flex 2023",
-      "modelo_monitorado": "Honda XRE 300",
-      "fipe": 29762.0,
-      "modelo_fipe": "XRE 300/ 300 ABS/ FLEX",
-      "desconto_pct": 16.3,
-      "economia": 4862,
+      "url": "https://sp.olx.com.br/sao-paulo-e-regiao/autos-e-pecas/motos/honda-biz-2009-1561995343",
+      "texto": "Honda Biz 2009",
+      "modelo_monitorado": "Honda Biz",
+      "fipe": 8437.0,
+      "modelo_fipe": "BIZ 125+",
+      "desconto_pct": 14.7,
+      "economia": 1237,
       "confianca_fipe": 1.6
     },
     {
@@ -135,6 +135,25 @@
       "confianca_fipe": 1.6
     },
     {
+      "titulo": "Honda Elite 125 2019",
+      "modelo_olx": "Elite 125",
+      "marca_olx": "Honda",
+      "preco": 10300,
+      "ano": 2019,
+      "km": 29889,
+      "municipio": "Santo André",
+      "uf": "SP",
+      "particular": true,
+      "url": "https://sp.olx.com.br/sao-paulo-e-regiao/autos-e-pecas/motos/honda-elite-125-2019-1562023988",
+      "texto": "Honda Elite 125 2019",
+      "modelo_monitorado": "Honda Elite 125",
+      "fipe": 11510.0,
+      "modelo_fipe": "ELITE 125",
+      "desconto_pct": 10.5,
+      "economia": 1210,
+      "confianca_fipe": 1.6
+    },
+    {
       "titulo": "Honda XRE 300/ 300 Abs/ Flex 2019",
       "modelo_olx": "XRE 300/ 300 Abs/ Flex",
       "marca_olx": "Honda",
@@ -151,6 +170,25 @@
       "modelo_fipe": "XRE 300/ 300 ABS/ FLEX",
       "desconto_pct": 10.3,
       "economia": 2522,
+      "confianca_fipe": 1.6
+    },
+    {
+      "titulo": "Honda CG 160 Titan Flexone/ed.especial 40 Anos 2025",
+      "modelo_olx": "CG 160 Titan Flexone/ed.especial 40 Anos",
+      "marca_olx": "Honda",
+      "preco": 18999,
+      "ano": 2025,
+      "km": 9000,
+      "municipio": "Mauá",
+      "uf": "SP",
+      "particular": true,
+      "url": "https://sp.olx.com.br/sao-paulo-e-regiao/autos-e-pecas/motos/honda-cg-160-titan-flexone-ed-especial-40-anos-2025-1559636866",
+      "texto": "Honda CG 160 Titan Flexone/ed.especial 40 Anos 2025",
+      "modelo_monitorado": "Honda CG 160",
+      "fipe": 21154.0,
+      "modelo_fipe": "CG 160 TITAN",
+      "desconto_pct": 10.2,
+      "economia": 2155,
       "confianca_fipe": 1.6
     },
     {
