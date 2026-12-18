@@ -1,5 +1,5 @@
 {
-  "atualizado": "18/12/2026 as 14:07",
+  "atualizado": "18/12/2026 as 16:38",
   "achados": [
     {
       "titulo": "HONDA PCX 2024 - IMPECÁVEL ",
@@ -151,25 +151,6 @@
       "modelo_fipe": "ELITE 125",
       "desconto_pct": 10.5,
       "economia": 1210,
-      "confianca_fipe": 1.6
-    },
-    {
-      "titulo": "Honda XRE 300/ 300 Abs/ Flex 2019",
-      "modelo_olx": "XRE 300/ 300 Abs/ Flex",
-      "marca_olx": "Honda",
-      "preco": 22000,
-      "ano": 2019,
-      "km": 30000,
-      "municipio": "São Bernardo do Campo",
-      "uf": "SP",
-      "particular": true,
-      "url": "https://sp.olx.com.br/sao-paulo-e-regiao/autos-e-pecas/motos/honda-xre-300-300-abs-flex-2019-1559486556",
-      "texto": "Honda XRE 300/ 300 Abs/ Flex 2019",
-      "modelo_monitorado": "Honda XRE 300",
-      "fipe": 24522.0,
-      "modelo_fipe": "XRE 300/ 300 ABS/ FLEX",
-      "desconto_pct": 10.3,
-      "economia": 2522,
       "confianca_fipe": 1.6
     },
     {
