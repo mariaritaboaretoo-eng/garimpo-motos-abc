@@ -1,5 +1,5 @@
 {
-  "atualizado": "22/12/2026 as 15:33",
+  "atualizado": "22/12/2026 as 17:46",
   "achados": [
     {
       "titulo": "Honda Biz 100 2004",
@@ -38,25 +38,6 @@
       "desconto_pct": 23.4,
       "economia": 3668,
       "confianca_fipe": 1.2
-    },
-    {
-      "titulo": "HONDA PCX 2024 - IMPECÁVEL ",
-      "modelo_olx": "PCX 160 DLX",
-      "marca_olx": "Honda",
-      "preco": 14900,
-      "ano": 2024,
-      "km": 18500,
-      "municipio": "Diadema",
-      "uf": "SP",
-      "particular": true,
-      "url": "https://sp.olx.com.br/sao-paulo-e-regiao/autos-e-pecas/motos/honda-pcx-2024-impecavel-1554206852",
-      "texto": "HONDA PCX 2024 - IMPECÁVEL ",
-      "modelo_monitorado": "Honda PCX",
-      "fipe": 18935.0,
-      "modelo_fipe": "PCX 160 ",
-      "desconto_pct": 21.3,
-      "economia": 4035,
-      "confianca_fipe": 1.6
     },
     {
       "titulo": "Honda elite 125",
