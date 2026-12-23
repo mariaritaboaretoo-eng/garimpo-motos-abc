@@ -1,25 +1,6 @@
 {
-  "atualizado": "22/12/2026 as 17:46",
+  "atualizado": "23/12/2026 as 15:26",
   "achados": [
-    {
-      "titulo": "Honda Biz 100 2004",
-      "modelo_olx": "Biz 100",
-      "marca_olx": "Honda",
-      "preco": 5000,
-      "ano": 2004,
-      "km": 28000,
-      "municipio": "Santo André",
-      "uf": "SP",
-      "particular": true,
-      "url": "https://sp.olx.com.br/sao-paulo-e-regiao/autos-e-pecas/motos/honda-biz-100-2004-1562856346",
-      "texto": "Honda Biz 100 2004",
-      "modelo_monitorado": "Honda Biz",
-      "fipe": 7438.0,
-      "modelo_fipe": "C 100 BIZ+",
-      "desconto_pct": 32.8,
-      "economia": 2438,
-      "confianca_fipe": 0.67
-    },
     {
       "titulo": "Factor 150 cc SEMINOVA",
       "modelo_olx": "Factor 150 ED",
@@ -40,6 +21,25 @@
       "confianca_fipe": 1.2
     },
     {
+      "titulo": "HONDA PCX 2024 - IMPECÁVEL ",
+      "modelo_olx": "PCX 160 DLX",
+      "marca_olx": "Honda",
+      "preco": 14900,
+      "ano": 2024,
+      "km": 18500,
+      "municipio": "Diadema",
+      "uf": "SP",
+      "particular": true,
+      "url": "https://sp.olx.com.br/sao-paulo-e-regiao/autos-e-pecas/motos/honda-pcx-2024-impecavel-1554206852",
+      "texto": "HONDA PCX 2024 - IMPECÁVEL ",
+      "modelo_monitorado": "Honda PCX",
+      "fipe": 18935.0,
+      "modelo_fipe": "PCX 160 ",
+      "desconto_pct": 21.3,
+      "economia": 4035,
+      "confianca_fipe": 1.6
+    },
+    {
       "titulo": "Honda elite 125",
       "modelo_olx": "Elite 125",
       "marca_olx": "Honda",
@@ -57,25 +57,6 @@
       "desconto_pct": 16.1,
       "economia": 2203,
       "confianca_fipe": 1.6
-    },
-    {
-      "titulo": "Factor 150",
-      "modelo_olx": "Factor DX",
-      "marca_olx": "Yamaha",
-      "preco": 15800,
-      "ano": 2026,
-      "km": 7000,
-      "municipio": "Santo André",
-      "uf": "SP",
-      "particular": true,
-      "url": "https://sp.olx.com.br/sao-paulo-e-regiao/autos-e-pecas/motos/factor-150-1559517285",
-      "texto": "Factor 150",
-      "modelo_monitorado": "Yamaha Factor 150",
-      "fipe": 18578.0,
-      "modelo_fipe": "YBR 150 FACTOR DX FLEX",
-      "desconto_pct": 15.0,
-      "economia": 2778,
-      "confianca_fipe": 0.4
     },
     {
       "titulo": "Honda Elite 125 2019",
@@ -173,6 +154,25 @@
       "confianca_fipe": 1.6
     },
     {
+      "titulo": "Honda Elite 125 2026",
+      "modelo_olx": "Elite 125",
+      "marca_olx": "Honda",
+      "preco": 13800,
+      "ano": 2026,
+      "km": 420,
+      "municipio": "São Bernardo do Campo",
+      "uf": "SP",
+      "particular": true,
+      "url": "https://sp.olx.com.br/sao-paulo-e-regiao/autos-e-pecas/motos/honda-elite-125-2026-1563155983",
+      "texto": "Honda Elite 125 2026",
+      "modelo_monitorado": "Honda Elite 125",
+      "fipe": 14909.0,
+      "modelo_fipe": "ELITE 125",
+      "desconto_pct": 7.4,
+      "economia": 1109,
+      "confianca_fipe": 1.6
+    },
+    {
       "titulo": "XTZ 250 LANDER ANO 2026 ACEITO TROCA POR MOTO MENOR VALOR PARCELO NO CARTÃO DE CRÉDITO",
       "modelo_olx": "XTZ 250 Lander Connected",
       "marca_olx": "Yamaha",
@@ -192,6 +192,25 @@
       "confianca_fipe": 1.6
     },
     {
+      "titulo": "Honda CG 160 Titan Flexone/ed.especial 40 Anos 2025",
+      "modelo_olx": "CG 160 Titan Flexone/ed.especial 40 Anos",
+      "marca_olx": "Honda",
+      "preco": 20000,
+      "ano": 2025,
+      "km": 8900,
+      "municipio": "Mauá",
+      "uf": "SP",
+      "particular": false,
+      "url": "https://sp.olx.com.br/sao-paulo-e-regiao/autos-e-pecas/motos/honda-cg-160-titan-flexone-ed-especial-40-anos-2025-1563275055",
+      "texto": "Honda CG 160 Titan Flexone/ed.especial 40 Anos 2025",
+      "modelo_monitorado": "Honda CG 160",
+      "fipe": 21154.0,
+      "modelo_fipe": "CG 160 TITAN",
+      "desconto_pct": 5.5,
+      "economia": 1154,
+      "confianca_fipe": 1.6
+    },
+    {
       "titulo": "Honda PCX 160 DLX ABS 2024",
       "modelo_olx": "PCX 160 DLX",
       "marca_olx": "Honda",
@@ -208,25 +227,6 @@
       "modelo_fipe": "PCX 160 ",
       "desconto_pct": 5.5,
       "economia": 1035,
-      "confianca_fipe": 1.6
-    },
-    {
-      "titulo": "Yamaha NMax 160 2020",
-      "modelo_olx": "NMax 160",
-      "marca_olx": "Yamaha",
-      "preco": 13800,
-      "ano": 2020,
-      "km": 27500,
-      "municipio": "São Bernardo do Campo",
-      "uf": "SP",
-      "particular": true,
-      "url": "https://sp.olx.com.br/sao-paulo-e-regiao/autos-e-pecas/motos/yamaha-nmax-160-2020-1562550842",
-      "texto": "Yamaha NMax 160 2020",
-      "modelo_monitorado": "Yamaha NMAX 160",
-      "fipe": 14586.0,
-      "modelo_fipe": "NMAX 160",
-      "desconto_pct": 5.4,
-      "economia": 786,
       "confianca_fipe": 1.6
     }
   ]
