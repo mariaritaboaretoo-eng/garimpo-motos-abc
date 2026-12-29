@@ -1,5 +1,5 @@
 {
-  "atualizado": "28/12/2026 as 18:50",
+  "atualizado": "28/12/2026 as 21:16",
   "achados": [
     {
       "titulo": "Factor 150 cc SEMINOVA",
@@ -75,25 +75,6 @@
       "modelo_fipe": "ELITE 125",
       "desconto_pct": 12.8,
       "economia": 1909,
-      "confianca_fipe": 1.6
-    },
-    {
-      "titulo": "Honda PCX 150/dlx 2015",
-      "modelo_olx": "PCX 150/dlx",
-      "marca_olx": "Honda",
-      "preco": 10000,
-      "ano": 2015,
-      "km": 9999,
-      "municipio": "Rio Grande da Serra",
-      "uf": "SP",
-      "particular": true,
-      "url": "https://sp.olx.com.br/sao-paulo-e-regiao/autos-e-pecas/motos/honda-pcx-150-dlx-2015-1563769698",
-      "texto": "Honda PCX 150/dlx 2015",
-      "modelo_monitorado": "Honda PCX",
-      "fipe": 11327.0,
-      "modelo_fipe": "PCX 150/DLX",
-      "desconto_pct": 11.7,
-      "economia": 1327,
       "confianca_fipe": 1.6
     },
     {
