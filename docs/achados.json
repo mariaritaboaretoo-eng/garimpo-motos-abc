@@ -1,5 +1,5 @@
 {
-  "atualizado": "28/12/2026 as 21:16",
+  "atualizado": "29/12/2026 as 16:25",
   "achados": [
     {
       "titulo": "Factor 150 cc SEMINOVA",
@@ -56,25 +56,6 @@
       "modelo_fipe": "ELITE 125",
       "desconto_pct": 14.0,
       "economia": 1610,
-      "confianca_fipe": 1.6
-    },
-    {
-      "titulo": "Honda Elite 125 2026",
-      "modelo_olx": "Elite 125",
-      "marca_olx": "Honda",
-      "preco": 13000,
-      "ano": 2026,
-      "km": 3600,
-      "municipio": "São Caetano do Sul",
-      "uf": "SP",
-      "particular": true,
-      "url": "https://sp.olx.com.br/sao-paulo-e-regiao/autos-e-pecas/motos/honda-elite-125-2026-1561541797",
-      "texto": "Honda Elite 125 2026",
-      "modelo_monitorado": "Honda Elite 125",
-      "fipe": 14909.0,
-      "modelo_fipe": "ELITE 125",
-      "desconto_pct": 12.8,
-      "economia": 1909,
       "confianca_fipe": 1.6
     },
     {
@@ -154,22 +135,22 @@
       "confianca_fipe": 1.6
     },
     {
-      "titulo": "Honda CG 160 Titan 2026 ABS - Apenas 4.000 km",
-      "modelo_olx": "CG 160 Titan",
+      "titulo": "Honda biz nova como de fabrica",
+      "modelo_olx": "Biz 125 EX/ 125 EX Flex",
       "marca_olx": "Honda",
-      "preco": 19900,
-      "ano": 2026,
-      "km": 4000,
-      "municipio": "São Bernardo do Campo",
+      "preco": 16000,
+      "ano": 2025,
+      "km": 3700,
+      "municipio": "Diadema",
       "uf": "SP",
       "particular": true,
-      "url": "https://sp.olx.com.br/sao-paulo-e-regiao/autos-e-pecas/motos/honda-cg-160-titan-2026-abs-apenas-4-000-km-1558740154",
-      "texto": "Honda CG 160 Titan 2026 ABS - Apenas 4.000 km",
-      "modelo_monitorado": "Honda CG 160",
-      "fipe": 21154.0,
-      "modelo_fipe": "CG 160 TITAN",
-      "desconto_pct": 5.9,
-      "economia": 1254,
+      "url": "https://sp.olx.com.br/sao-paulo-e-regiao/autos-e-pecas/motos/honda-biz-nova-como-de-fabrica-1564378264",
+      "texto": "Honda biz nova como de fabrica",
+      "modelo_monitorado": "Honda Biz",
+      "fipe": 17108.0,
+      "modelo_fipe": "BIZ 125 EX/ 125 EX FLEX",
+      "desconto_pct": 6.5,
+      "economia": 1108,
       "confianca_fipe": 1.6
     },
     {
